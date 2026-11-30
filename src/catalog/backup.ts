@@ -9,6 +9,7 @@ export const backupActions = [
   "CreateBackupVault",
   "CreateFramework",
   "CreateLegalHold",
+  "CreateLocalBackupVault",
   "CreateLogicallyAirGappedBackupVault",
   "CreateReportPlan",
   "CreateRestoreAccessBackupVault",

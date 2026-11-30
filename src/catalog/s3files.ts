@@ -4,6 +4,7 @@ export const s3filesActions = [
   "ClientWrite",
   "CreateAccessPoint",
   "CreateFileSystem",
+  "CreateMountSession",
   "CreateMountTarget",
   "DeleteAccessPoint",
   "DeleteFileSystem",

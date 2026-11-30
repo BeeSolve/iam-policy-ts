@@ -5,6 +5,7 @@ export const elasticfilesystemActions = [
   "ClientWrite",
   "CreateAccessPoint",
   "CreateFileSystem",
+  "CreateMountSession",
   "CreateMountTarget",
   "CreateReplicationConfiguration",
   "CreateTags",

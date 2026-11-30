@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/iam-policy-ts",
-  "version": "26.11.29",
+  "version": "26.11.30",
   "description": "Type-safe IAM policy helpers with auto-generated action catalog from AWS",
   "type": "module",
   "exports": {
@@ -220,6 +220,10 @@
       "import": "./dist/catalog/autoscaling-plans.js",
       "types": "./dist/catalog/autoscaling-plans.d.ts"
     },
+    "./aws-catalog": {
+      "import": "./dist/catalog/aws-catalog.js",
+      "types": "./dist/catalog/aws-catalog.d.ts"
+    },
     "./aws-external-anthropic": {
       "import": "./dist/catalog/aws-external-anthropic.js",
       "types": "./dist/catalog/aws-external-anthropic.d.ts"
@@ -247,6 +251,10 @@
     "./backup": {
       "import": "./dist/catalog/backup.js",
       "types": "./dist/catalog/backup.d.ts"
+    },
+    "./backup-external": {
+      "import": "./dist/catalog/backup-external.js",
+      "types": "./dist/catalog/backup-external.d.ts"
     },
     "./backup-gateway": {
       "import": "./dist/catalog/backup-gateway.js",
@@ -512,6 +520,10 @@
       "import": "./dist/catalog/cost-optimization-hub.js",
       "types": "./dist/catalog/cost-optimization-hub.d.ts"
     },
+    "./credentialbroker": {
+      "import": "./dist/catalog/credentialbroker.js",
+      "types": "./dist/catalog/credentialbroker.d.ts"
+    },
     "./cur": {
       "import": "./dist/catalog/cur.js",
       "types": "./dist/catalog/cur.d.ts"
@@ -659,6 +671,10 @@
     "./elasticfilesystem": {
       "import": "./dist/catalog/elasticfilesystem.js",
       "types": "./dist/catalog/elasticfilesystem.d.ts"
+    },
+    "./elasticfilesystem-endpoint": {
+      "import": "./dist/catalog/elasticfilesystem-endpoint.js",
+      "types": "./dist/catalog/elasticfilesystem-endpoint.d.ts"
     },
     "./elasticloadbalancing": {
       "import": "./dist/catalog/elasticloadbalancing.js",
@@ -1483,6 +1499,10 @@
     "./s3files": {
       "import": "./dist/catalog/s3files.js",
       "types": "./dist/catalog/s3files.d.ts"
+    },
+    "./s3files-endpoint": {
+      "import": "./dist/catalog/s3files-endpoint.js",
+      "types": "./dist/catalog/s3files-endpoint.d.ts"
     },
     "./s3tables": {
       "import": "./dist/catalog/s3tables.js",
