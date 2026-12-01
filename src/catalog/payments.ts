@@ -4,8 +4,12 @@ export const paymentsActions = [
   "CreateConnectedAccount",
   "CreateFinancingApplication",
   "CreatePaymentInstrument",
+  "CreatePaymentsManagerIntegration",
+  "CreatePaymentsManagerIntegrationUser",
   "DeleteConnectedAccount",
   "DeletePaymentInstrument",
+  "DeletePaymentsManagerIntegration",
+  "DeletePaymentsManagerIntegrationUser",
   "GetAccountBalance",
   "GetConnectedAccount",
   "GetFinancialRecord",
@@ -14,6 +18,7 @@ export const paymentsActions = [
   "GetFinancingLineWithdrawal",
   "GetFinancingOption",
   "GetPaymentInstrument",
+  "GetPaymentsManagerIntegration",
   "GetPaymentStatus",
   "ListConnectedAccounts",
   "ListFinancialRecords",
@@ -24,6 +29,8 @@ export const paymentsActions = [
   "ListPaymentPreferences",
   "ListPaymentProgramOptions",
   "ListPaymentProgramStatus",
+  "ListPaymentsManagerIntegrations",
+  "ListPaymentsManagerIntegrationUsers",
   "ListTagsForResource",
   "MakePayment",
   "TagResource",
@@ -31,6 +38,7 @@ export const paymentsActions = [
   "UpdateFinancingApplication",
   "UpdatePaymentInstrument",
   "UpdatePaymentPreferences",
+  "UpdatePaymentsManagerIntegration",
 ] as const;
 
 export type PaymentsAction = (typeof paymentsActions)[number];

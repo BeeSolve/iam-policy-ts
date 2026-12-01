@@ -1,5 +1,6 @@
 export const lakeformationActions = [
   "AddLFTagsToResource",
+  "AnalyzeAccess",
   "AttachRLSPolicy",
   "BatchGrantPermissions",
   "BatchRevokePermissions",
@@ -36,6 +37,7 @@ export const lakeformationActions = [
   "GetResourceLFTags",
   "GetRLSPolicy",
   "GetTableObjects",
+  "GetTemporaryGlueFunctionCredentials",
   "GetTemporaryGluePartitionCredentials",
   "GetTemporaryGlueTableCredentials",
   "GetWorkUnitResults",

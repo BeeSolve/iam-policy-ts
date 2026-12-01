@@ -71,6 +71,7 @@ export const drsActions = [
   "NotifyReplicationServerAuthenticationForDrs",
   "NotifyVolumeEventForDrs",
   "PutLaunchAction",
+  "RebindSourceServer",
   "ReorderRecoveryPlanSteps",
   "RetryDataReplication",
   "RetryRecoveryPlanExecutionStep",
