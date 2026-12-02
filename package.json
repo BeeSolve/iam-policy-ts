@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/iam-policy-ts",
-  "version": "26.12.1",
+  "version": "26.12.2",
   "description": "Type-safe IAM policy helpers with auto-generated action catalog from AWS",
   "type": "module",
   "exports": {
@@ -504,6 +504,10 @@
       "import": "./dist/catalog/consolidatedbilling.js",
       "types": "./dist/catalog/consolidatedbilling.d.ts"
     },
+    "./context": {
+      "import": "./dist/catalog/context.js",
+      "types": "./dist/catalog/context.d.ts"
+    },
     "./continuum": {
       "import": "./dist/catalog/continuum.js",
       "types": "./dist/catalog/continuum.d.ts"
@@ -831,6 +835,10 @@
     "./greengrass": {
       "import": "./dist/catalog/greengrass.js",
       "types": "./dist/catalog/greengrass.d.ts"
+    },
+    "./greenlight": {
+      "import": "./dist/catalog/greenlight.js",
+      "types": "./dist/catalog/greenlight.d.ts"
     },
     "./groundstation": {
       "import": "./dist/catalog/groundstation.js",

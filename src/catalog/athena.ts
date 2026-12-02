@@ -39,6 +39,7 @@ export const athenaActions = [
   "GetQueryExecutions",
   "GetQueryResults",
   "GetQueryResultsStream",
+  "GetQueryResultStream",
   "GetQueryRuntimeStatistics",
   "GetResourceDashboard",
   "GetSession",
