@@ -1,5 +1,8 @@
 export const startupsActions = [
+  "GetBenefitRedemption",
   "GetSpendSummary",
+  "ListBenefitRedemptions",
+  "StartBenefitRedemption",
 ] as const;
 
 export type StartupsAction = (typeof startupsActions)[number];

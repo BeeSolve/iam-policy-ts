@@ -60,6 +60,7 @@ export const wellarchitectedActions = [
   "GetWorkload",
   "ImportLens",
   "ListAgentContexts",
+  "ListAgentContextSuggestions",
   "ListAgentGoals",
   "ListAgentOrganizationalReports",
   "ListAgentProfiles",
