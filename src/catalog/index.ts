@@ -87,6 +87,7 @@ export * from "./cleanrooms.js";
 export * from "./cleanrooms-ml.js";
 export * from "./cloud9.js";
 export * from "./clouddirectory.js";
+export * from "./cloudextensions.js";
 export * from "./cloudformation.js";
 export * from "./cloudfront.js";
 export * from "./cloudfront-keyvaluestore.js";

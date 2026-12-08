@@ -56,6 +56,7 @@ export const organizationsActions = [
   "PutResourcePolicy",
   "RegisterDelegatedAdministrator",
   "RemoveAccountFromOrganization",
+  "ResendOneTimePasscode",
   "TagResource",
   "TerminateResponsibilityTransfer",
   "UntagResource",

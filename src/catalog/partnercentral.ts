@@ -62,6 +62,7 @@ export const partnercentralActions = [
   "GetBenefit",
   "GetBenefitAllocation",
   "GetBenefitApplication",
+  "GetBenefitQualification",
   "GetBusinessPlan",
   "GetBusinessPlanAttachment",
   "GetBusinessPlanAttachmentImportTask",

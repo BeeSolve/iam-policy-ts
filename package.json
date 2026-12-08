@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/iam-policy-ts",
-  "version": "26.12.5",
+  "version": "26.12.8",
   "description": "Type-safe IAM policy helpers with auto-generated action catalog from AWS",
   "type": "module",
   "exports": {
@@ -363,6 +363,10 @@
     "./clouddirectory": {
       "import": "./dist/catalog/clouddirectory.js",
       "types": "./dist/catalog/clouddirectory.d.ts"
+    },
+    "./cloudextensions": {
+      "import": "./dist/catalog/cloudextensions.js",
+      "types": "./dist/catalog/cloudextensions.d.ts"
     },
     "./cloudformation": {
       "import": "./dist/catalog/cloudformation.js",

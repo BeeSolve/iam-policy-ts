@@ -1,6 +1,8 @@
 export const logsActions = [
   "AssociateKmsKey",
   "AssociateSourceToS3TableIntegration",
+  "BatchDeleteAccountUsageLimit",
+  "BatchPutAccountUsageLimit",
   "CallWithBearerToken",
   "CancelExportTask",
   "CancelImportTask",
@@ -79,6 +81,7 @@ export const logsActions = [
   "IntegrateWithDataset",
   "IntegrateWithS3Table",
   "Link",
+  "ListAccountUsageLimits",
   "ListAggregateLogGroupSummaries",
   "ListAnomalies",
   "ListEntitiesForLogGroup",

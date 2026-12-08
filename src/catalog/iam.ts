@@ -207,6 +207,7 @@ export const iamActions = [
   "UpdateAccountPasswordPolicy",
   "UpdateAssumeRolePolicy",
   "UpdateCloudFrontPublicKey",
+  "UpdateDelegationRequest",
   "UpdateGroup",
   "UpdateLoginProfile",
   "UpdateOpenIDConnectProvider",
