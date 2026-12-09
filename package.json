@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/iam-policy-ts",
-  "version": "26.12.8",
+  "version": "26.12.9",
   "description": "Type-safe IAM policy helpers with auto-generated action catalog from AWS",
   "type": "module",
   "exports": {
@@ -35,6 +35,10 @@
     "./account-access": {
       "import": "./dist/catalog/account-access.js",
       "types": "./dist/catalog/account-access.d.ts"
+    },
+    "./account-resolution-center": {
+      "import": "./dist/catalog/account-resolution-center.js",
+      "types": "./dist/catalog/account-resolution-center.d.ts"
     },
     "./acm": {
       "import": "./dist/catalog/acm.js",

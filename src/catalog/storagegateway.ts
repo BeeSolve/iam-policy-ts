@@ -92,6 +92,7 @@ export const storagegatewayActions = [
   "UpdateNFSFileShare",
   "UpdateSMBFileShare",
   "UpdateSMBFileShareVisibility",
+  "UpdateSMBLdapsSettings",
   "UpdateSMBLocalGroups",
   "UpdateSMBSecurityStrategy",
   "UpdateSnapshotSchedule",

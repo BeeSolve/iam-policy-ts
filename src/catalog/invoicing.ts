@@ -4,6 +4,7 @@ export const invoicingActions = [
   "CreateProcurementPortalPreference",
   "DeleteInvoiceUnit",
   "DeleteProcurementPortalPreference",
+  "GetEinvoiceDocument",
   "GetInvoiceCorrection",
   "GetInvoiceEmailDeliveryPreferences",
   "GetInvoicePDF",

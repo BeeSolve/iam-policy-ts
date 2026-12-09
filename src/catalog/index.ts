@@ -5,6 +5,7 @@ export * from "./abuse.js";
 export * from "./access-analyzer.js";
 export * from "./account.js";
 export * from "./account-access.js";
+export * from "./account-resolution-center.js";
 export * from "./acm.js";
 export * from "./acm-pca.js";
 export * from "./aco-automation.js";

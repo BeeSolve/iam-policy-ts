@@ -13,6 +13,7 @@ export const healthActions = [
   "DescribeEventsForOrganization",
   "DescribeEventTypes",
   "DescribeHealthServiceStatusForOrganization",
+  "DescribeServiceLifecycle",
   "DescribeTagKeys",
   "DescribeTagKeysForOrganization",
   "DescribeTags",
