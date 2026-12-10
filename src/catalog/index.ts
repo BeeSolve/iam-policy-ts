@@ -98,6 +98,8 @@ export * from "./cloudshell.js";
 export * from "./cloudtrail.js";
 export * from "./cloudtrail-data.js";
 export * from "./cloudwatch.js";
+export * from "./coda.js";
+export * from "./coda-access.js";
 export * from "./codeartifact.js";
 export * from "./codebuild.js";
 export * from "./codecatalyst.js";

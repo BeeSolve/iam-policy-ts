@@ -511,6 +511,7 @@ export const sagemakerActions = [
   "UpdateSharedModel",
   "UpdateSpace",
   "UpdateTrainingJob",
+  "UpdateTrainingPlan",
   "UpdateTrial",
   "UpdateTrialComponent",
   "UpdateUserProfile",

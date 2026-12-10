@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/iam-policy-ts",
-  "version": "26.12.9",
+  "version": "26.12.10",
   "description": "Type-safe IAM policy helpers with auto-generated action catalog from AWS",
   "type": "module",
   "exports": {
@@ -407,6 +407,14 @@
     "./cloudwatch": {
       "import": "./dist/catalog/cloudwatch.js",
       "types": "./dist/catalog/cloudwatch.d.ts"
+    },
+    "./coda": {
+      "import": "./dist/catalog/coda.js",
+      "types": "./dist/catalog/coda.d.ts"
+    },
+    "./coda-access": {
+      "import": "./dist/catalog/coda-access.js",
+      "types": "./dist/catalog/coda-access.d.ts"
     },
     "./codeartifact": {
       "import": "./dist/catalog/codeartifact.js",

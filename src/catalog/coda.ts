@@ -1,0 +1,45 @@
+export const codaActions = [
+  "AcceptDelegation",
+  "AcceptDelegationRenewal",
+  "AssociateCapabilityGrant",
+  "CancelDelegation",
+  "CreateAccessGroup",
+  "CreateCapability",
+  "CreateDelegation",
+  "CreateDelegationRenewal",
+  "CreatePackage",
+  "DeleteAccessGroup",
+  "DeleteCapability",
+  "DeletePackage",
+  "DisassociateCapabilityGrant",
+  "GetAccessGroup",
+  "GetAccessGroupPolicy",
+  "GetCapability",
+  "GetCapabilityGrant",
+  "GetDelegation",
+  "GetLinkedAccount",
+  "GetPackage",
+  "GetSettings",
+  "ListAccessGroups",
+  "ListCapabilities",
+  "ListCapabilityGrants",
+  "ListDelegations",
+  "ListLinkedAccounts",
+  "ListPackages",
+  "ListTagsForResource",
+  "PutAccessGroupPolicy",
+  "RejectDelegation",
+  "RejectDelegationRenewal",
+  "RevokeDelegation",
+  "TagResource",
+  "UntagResource",
+  "UpdateAccessGroup",
+  "UpdateLinkedAccount",
+  "UpdateSettings",
+] as const;
+
+export type CodaAction = (typeof codaActions)[number];
+
+export function coda(action: CodaAction | "*"): `coda:${CodaAction | "*"}` {
+  return `coda:${action}` as `coda:${CodaAction | "*"}`;
+}
