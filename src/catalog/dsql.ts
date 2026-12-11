@@ -2,6 +2,7 @@ export const dsqlActions = [
   "AddPeerCluster",
   "AllowVendedLogDeliveryForResource",
   "CreateCluster",
+  "CreateClusterFromSource",
   "CreateStream",
   "DbConnect",
   "DbConnectAdmin",
@@ -29,6 +30,7 @@ export const dsqlActions = [
   "TagResource",
   "UntagResource",
   "UpdateCluster",
+  "UpdateClusterRecoveryConfiguration",
   "UpdateStream",
 ] as const;
 
