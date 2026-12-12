@@ -280,6 +280,7 @@ export const glueActions = [
   "SearchAssets",
   "SearchTables",
   "SendFeedback",
+  "SendMetadata",
   "SendRecipeAction",
   "StartBlueprintRun",
   "StartColumnStatisticsTaskRun",
