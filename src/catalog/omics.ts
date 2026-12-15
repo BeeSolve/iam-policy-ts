@@ -107,6 +107,7 @@ export const omicsActions = [
   "UpdateWorkflow",
   "UpdateWorkflowVersion",
   "UploadReadSetPart",
+  "UseConfiguration",
 ] as const;
 
 export type OmicsAction = (typeof omicsActions)[number];

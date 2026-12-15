@@ -8,6 +8,7 @@ export const socialMessagingActions = [
   "DeleteWhatsAppFlow",
   "DeleteWhatsAppMessageMedia",
   "DeleteWhatsAppMessageTemplate",
+  "DeleteWhatsAppUsername",
   "DeprecateWhatsAppFlow",
   "DisassociateWhatsAppBusinessAccount",
   "GetLinkedWhatsAppBusinessAccount",
@@ -24,6 +25,7 @@ export const socialMessagingActions = [
   "ListWhatsAppFlows",
   "ListWhatsAppMessageTemplates",
   "ListWhatsAppTemplateLibrary",
+  "ListWhatsAppUsernameSuggestions",
   "PostWhatsAppMessageMedia",
   "PublishWhatsAppFlow",
   "PutWhatsAppBusinessAccountEventDestinations",
@@ -37,6 +39,7 @@ export const socialMessagingActions = [
   "UpdateWhatsAppFlow",
   "UpdateWhatsAppFlowAssets",
   "UpdateWhatsAppMessageTemplate",
+  "UpdateWhatsAppUsername",
 ] as const;
 
 export type SocialMessagingAction = (typeof socialMessagingActions)[number];

@@ -16,6 +16,8 @@ export const resiliencehubActions = [
   "CreateServiceFunctionResources",
   "CreateSystem",
   "CreateTest",
+  "CreateTestTemplate",
+  "CreateTestTemplateVersion",
   "CreateUserJourney",
   "DeleteApp",
   "DeleteAppAssessment",
@@ -33,6 +35,7 @@ export const resiliencehubActions = [
   "DeleteSystem",
   "DeleteTest",
   "DeleteTestSources",
+  "DeleteTestTemplate",
   "DeleteUserJourney",
   "DescribeApp",
   "DescribeAppAssessment",
@@ -104,6 +107,7 @@ export const resiliencehubActions = [
   "ListTests",
   "ListTestSources",
   "ListTestTemplates",
+  "ListTestTemplateVersions",
   "ListUnsupportedAppVersionResources",
   "ListUserJourneys",
   "PublishAppVersion",
@@ -135,6 +139,7 @@ export const resiliencehubActions = [
   "UpdateServiceFunction",
   "UpdateSystem",
   "UpdateTest",
+  "UpdateTestTemplate",
   "UpdateUserJourney",
 ] as const;
 
