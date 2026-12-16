@@ -17,6 +17,7 @@ export const userSubscriptionsActions = [
   "ListClaimAddOns",
   "ListClaims",
   "ListEntitlements",
+  "ListSeatAssignments",
   "ListUsageLimits",
   "ListUsagesAndLimits",
   "ListUserSubscriptions",

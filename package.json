@@ -1,6 +1,6 @@
 {
   "name": "@beesolve/iam-policy-ts",
-  "version": "26.12.15",
+  "version": "26.12.16",
   "description": "Type-safe IAM policy helpers with auto-generated action catalog from AWS",
   "type": "module",
   "exports": {
@@ -163,6 +163,10 @@
     "./appmesh-preview": {
       "import": "./dist/catalog/appmesh-preview.js",
       "types": "./dist/catalog/appmesh-preview.d.ts"
+    },
+    "./appmonetization": {
+      "import": "./dist/catalog/appmonetization.js",
+      "types": "./dist/catalog/appmonetization.d.ts"
     },
     "./apprunner": {
       "import": "./dist/catalog/apprunner.js",

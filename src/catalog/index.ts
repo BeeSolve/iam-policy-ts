@@ -37,6 +37,7 @@ export * from "./application-transformation.js";
 export * from "./applicationinsights.js";
 export * from "./appmesh.js";
 export * from "./appmesh-preview.js";
+export * from "./appmonetization.js";
 export * from "./apprunner.js";
 export * from "./appstream.js";
 export * from "./appstudio.js";
