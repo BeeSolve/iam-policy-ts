@@ -13,6 +13,7 @@ export const codewhispererActions = [
   "ListCustomizationVersions",
   "ListProfiles",
   "ListTagsForResource",
+  "StartEnterpriseManagementOptIn",
   "TagResource",
   "TestOtelConnection",
   "UntagResource",
