@@ -11,6 +11,7 @@ export const invoicingActions = [
   "GetInvoiceUnit",
   "GetProcurementPortalPreference",
   "ListInvoiceCorrections",
+  "ListInvoiceLineItems",
   "ListInvoiceSummaries",
   "ListInvoiceUnits",
   "ListProcurementPortalPreferences",

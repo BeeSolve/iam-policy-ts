@@ -191,6 +191,7 @@ export const iamActions = [
   "TagUser",
   "TagWorkloadIdentityProvider",
   "TagWorkloadIdentityTemplate",
+  "TestRequestAuthorizationPolicies",
   "UntagInstanceProfile",
   "UntagMFADevice",
   "UntagOpenIDConnectProvider",
