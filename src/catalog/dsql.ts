@@ -31,6 +31,7 @@ export const dsqlActions = [
   "UntagResource",
   "UpdateCluster",
   "UpdateClusterRecoveryConfiguration",
+  "UpdateClusterVersions",
   "UpdateStream",
 ] as const;
 
