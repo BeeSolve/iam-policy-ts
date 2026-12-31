@@ -11,6 +11,7 @@ export const workspacesInstancesActions = [
   "ListTagsForResource",
   "ListWorkspaceInstances",
   "ModifyVolume",
+  "ModifyWorkspaceInstance",
   "TagResource",
   "UntagResource",
 ] as const;

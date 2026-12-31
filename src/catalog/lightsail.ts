@@ -5,6 +5,7 @@ export const lightsailActions = [
   "AttachInstancesToLoadBalancer",
   "AttachLoadBalancerTlsCertificate",
   "AttachStaticIp",
+  "CheckSubdomainAvailability",
   "CloseInstancePublicPorts",
   "CopySnapshot",
   "CreateBucket",
@@ -31,6 +32,7 @@ export const lightsailActions = [
   "CreateRelationalDatabase",
   "CreateRelationalDatabaseFromSnapshot",
   "CreateRelationalDatabaseSnapshot",
+  "CreateSubdomain",
   "DeleteAlarm",
   "DeleteAutoSnapshot",
   "DeleteBucket",
@@ -52,6 +54,7 @@ export const lightsailActions = [
   "DeleteLoadBalancerTlsCertificate",
   "DeleteRelationalDatabase",
   "DeleteRelationalDatabaseSnapshot",
+  "DeleteSubdomain",
   "DetachCertificateFromDistribution",
   "DetachDisk",
   "DetachInstancesFromLoadBalancer",
@@ -125,6 +128,7 @@ export const lightsailActions = [
   "GetSetupHistory",
   "GetStaticIp",
   "GetStaticIps",
+  "GetSubdomains",
   "ImportKeyPair",
   "IsVpcPeered",
   "OpenInstancePublicPorts",
@@ -160,6 +164,7 @@ export const lightsailActions = [
   "UpdateLoadBalancerAttribute",
   "UpdateRelationalDatabase",
   "UpdateRelationalDatabaseParameters",
+  "UpdateSubdomainAssociation",
 ] as const;
 
 export type LightsailAction = (typeof lightsailActions)[number];
